@@ -97,3 +97,6 @@ Replace this placeholder with your unlisted YouTube link:
 
 - This app is intentionally offline-first to match the assignment requirement for local SQLite/Room storage.
 - If you want to publish the project, initialize a Git repository, commit the files, and push them to your GitHub repository before adding the final repo link here.
+## Github Link
+
+https://github.com/ST10447754/OPSC-Part-3.git
